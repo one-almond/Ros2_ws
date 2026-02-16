@@ -1,0 +1,31 @@
+[0.013s] Invoking command in '/home/aidan/ros_ws/build/rr_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/rr_arm -- -j8 -l8
+[0.054s] Invoked command in '/home/aidan/ros_ws/build/rr_arm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/rr_arm -- -j8 -l8
+[0.056s] Invoking command in '/home/aidan/ros_ws/build/rr_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aidan/ros_ws/build/rr_arm
+[0.065s] -- Install configuration: ""
+[0.066s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/launch
+[0.066s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/launch/view.launch.py
+[0.066s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/launch/gazebo.launch.py
+[0.066s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/urdf
+[0.066s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/urdf/rr_arm_bot.urdf.xacro
+[0.066s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/worlds
+[0.066s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/worlds/base.sdf
+[0.066s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/config
+[0.066s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/config/view.rviz
+[0.067s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/config/gazebo.yaml
+[0.067s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/config/control.yaml
+[0.067s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/ament_index/resource_index/package_run_dependencies/rr_arm
+[0.067s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/ament_index/resource_index/parent_prefix_path/rr_arm
+[0.067s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/environment/ament_prefix_path.sh
+[0.067s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/environment/ament_prefix_path.dsv
+[0.067s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/environment/path.sh
+[0.067s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/environment/path.dsv
+[0.067s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/local_setup.bash
+[0.068s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/local_setup.sh
+[0.068s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/local_setup.zsh
+[0.068s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/local_setup.dsv
+[0.068s] -- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/package.dsv
+[0.068s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/ament_index/resource_index/packages/rr_arm
+[0.068s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/cmake/rr_armConfig.cmake
+[0.068s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/cmake/rr_armConfig-version.cmake
+[0.068s] -- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/package.xml
+[0.083s] Invoked command in '/home/aidan/ros_ws/build/rr_arm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aidan/ros_ws/build/rr_arm

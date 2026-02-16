@@ -1,0 +1,66 @@
+[0.012s] Invoking command in '/home/aidan/ros_ws/build/diff_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/diff_robot -- -j8 -l8
+[0.058s] [ 75%] Built target vel_publisher
+[0.058s] [100%] Built target pose_publisher
+[0.080s] Invoked command in '/home/aidan/ros_ws/build/diff_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/diff_robot -- -j8 -l8
+[0.081s] Invoking command in '/home/aidan/ros_ws/build/diff_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aidan/ros_ws/build/diff_robot
+[0.087s] -- Install configuration: ""
+[0.087s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//launch
+[0.087s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//launch/robot.launch.py
+[0.087s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//launch/new.launch.py
+[0.087s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control
+[0.087s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/pure_pursit.py
+[0.087s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/diff_drive_controller.yaml
+[0.087s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/keyboard_control.py
+[0.087s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/visualize.py
+[0.087s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world
+[0.087s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/monza_track.world
+[0.087s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models
+[0.087s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/model.sdf
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/model.config
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/model-1_4.sdf
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/materials
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/materials/textures
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/materials/textures/tarmac.png
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/materials/scripts
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/materials/scripts/asphalt.material
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/interlagos_track
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/interlagos_track/model.sdf
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/interlagos_track/model.config
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/interlagos_track/interlagos_track.stl
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/silverstone_track
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/silverstone_track/model.sdf
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/silverstone_track/model.config
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/silverstone_track/silverstone_track.stl
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/monza_track
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/monza_track/model.sdf
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/monza_track/model.config
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/monza_track/monza_track.stl
+[0.088s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/silverstone_track.world
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/office_small.world
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/interlagos_track.world
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map/my_map.pgm
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map/slam_params.yaml
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map/map_io.cpp
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map/map_mode.cpp
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map/read_map.py
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map/my_map.yaml
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/lib/diff_robot/pose_publisher
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/lib/diff_robot/vel_publisher
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/ament_index/resource_index/package_run_dependencies/diff_robot
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/ament_index/resource_index/parent_prefix_path/diff_robot
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/ament_prefix_path.sh
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/ament_prefix_path.dsv
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/path.sh
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/path.dsv
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.bash
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.sh
+[0.089s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.zsh
+[0.090s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.dsv
+[0.090s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/package.dsv
+[0.090s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/ament_index/resource_index/packages/diff_robot
+[0.090s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/cmake/diff_robotConfig.cmake
+[0.090s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/cmake/diff_robotConfig-version.cmake
+[0.090s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/package.xml
+[0.090s] Invoked command in '/home/aidan/ros_ws/build/diff_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aidan/ros_ws/build/diff_robot

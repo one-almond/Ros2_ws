@@ -1,0 +1,8 @@
+rrbot_controller:
+  type: joint_trajectory_controller/JointTrajectoryController
+  joints:
+    - arm1_joint
+    - arm2_joint
+
+joint_state_broadcaster:
+  type: joint_state_broadcaster/JointStateBroadcaster

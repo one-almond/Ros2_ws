@@ -1,0 +1,41 @@
+[0.015s] Invoking command in '/home/aidan/ros_ws/build/diff_drive': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/diff_drive -- -j8 -l8
+[0.038s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.148s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.171s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.174s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.178s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.186s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.196s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.222s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.223s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.304s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.345s] -- Found ros2_control: 2.53.0 (/opt/ros/humble/share/ros2_control/cmake)
+[0.345s] -- Found controller_manager: 2.51.0 (/opt/ros/humble/share/controller_manager/cmake)
+[0.486s] -- Found diff_drive_controller: 2.52.0 (/opt/ros/humble/share/diff_drive_controller/cmake)
+[0.538s] -- Found joint_state_broadcaster: 2.52.0 (/opt/ros/humble/share/joint_state_broadcaster/cmake)
+[0.548s] -- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)
+[0.551s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.553s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.583s] -- Found ros_gz_sim: 0.244.20 (/opt/ros/humble/share/ros_gz_sim/cmake)
+[0.584s] -- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)
+[0.592s] [31mCMake Error at CMakeLists.txt:18 (find_package):
+[0.592s]   By not providing "Findlaunch.cmake" in CMAKE_MODULE_PATH this project has
+[0.592s]   asked CMake to find a package configuration file provided by "launch", but
+[0.592s]   CMake did not find one.
+[0.592s] 
+[0.592s]   Could not find a package configuration file provided by "launch" with any
+[0.593s]   of the following names:
+[0.593s] 
+[0.593s]     launchConfig.cmake
+[0.593s]     launch-config.cmake
+[0.593s] 
+[0.593s]   Add the installation prefix of "launch" to CMAKE_PREFIX_PATH or set
+[0.593s]   "launch_DIR" to a directory containing one of the above files.  If "launch"
+[0.593s]   provides a separate development package or SDK, be sure it has been
+[0.593s]   installed.
+[0.593s] 
+[0.593s] [0m
+[0.593s] -- Configuring incomplete, errors occurred!
+[0.593s] See also "/home/aidan/ros_ws/build/diff_drive/CMakeFiles/CMakeOutput.log".
+[0.600s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1
+[0.602s] Invoked command in '/home/aidan/ros_ws/build/diff_drive' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/diff_drive -- -j8 -l8

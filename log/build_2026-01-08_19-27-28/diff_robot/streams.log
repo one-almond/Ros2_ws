@@ -1,0 +1,34 @@
+[0.021s] Invoking command in '/home/aidan/ros_ws/build/diff_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/diff_robot -- -j8 -l8
+[0.077s] [35m[1mConsolidate compiler generated dependencies of target pose_publisher[0m
+[0.082s] [35m[1mConsolidate compiler generated dependencies of target vel_publisher[0m
+[0.098s] [ 50%] Built target pose_publisher
+[0.110s] [100%] Built target vel_publisher
+[0.146s] Invoked command in '/home/aidan/ros_ws/build/diff_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/diff_robot -- -j8 -l8
+[0.148s] Invoking command in '/home/aidan/ros_ws/build/diff_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aidan/ros_ws/build/diff_robot
+[0.157s] -- Install configuration: ""
+[0.157s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//launch
+[0.157s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//launch/robot.launch.py
+[0.157s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//launch/new.launch.py
+[0.157s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control
+[0.158s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/pure_pursit.py
+[0.158s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/diff_drive_controller.yaml
+[0.158s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/keyboard_control.py
+[0.158s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/visualize.py
+[0.158s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/lib/diff_robot/pose_publisher
+[0.158s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/lib/diff_robot/vel_publisher
+[0.158s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/ament_index/resource_index/package_run_dependencies/diff_robot
+[0.158s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/ament_index/resource_index/parent_prefix_path/diff_robot
+[0.158s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/ament_prefix_path.sh
+[0.159s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/ament_prefix_path.dsv
+[0.159s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/path.sh
+[0.159s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/path.dsv
+[0.159s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.bash
+[0.159s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.sh
+[0.159s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.zsh
+[0.159s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.dsv
+[0.159s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/package.dsv
+[0.159s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/ament_index/resource_index/packages/diff_robot
+[0.160s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/cmake/diff_robotConfig.cmake
+[0.160s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/cmake/diff_robotConfig-version.cmake
+[0.160s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/package.xml
+[0.162s] Invoked command in '/home/aidan/ros_ws/build/diff_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aidan/ros_ws/build/diff_robot

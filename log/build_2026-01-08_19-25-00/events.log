@@ -1,0 +1,458 @@
+[0.000000] (-) TimerEvent: {}
+[0.000224] (diff_drive) JobQueued: {'identifier': 'diff_drive', 'dependencies': OrderedDict()}
+[0.000267] (diff_robot) JobQueued: {'identifier': 'diff_robot', 'dependencies': OrderedDict()}
+[0.000329] (rr_arm) JobQueued: {'identifier': 'rr_arm', 'dependencies': OrderedDict()}
+[0.001257] (diff_drive) JobStarted: {'identifier': 'diff_drive'}
+[0.008413] (diff_robot) JobStarted: {'identifier': 'diff_robot'}
+[0.012246] (rr_arm) JobStarted: {'identifier': 'rr_arm'}
+[0.018532] (diff_drive) JobProgress: {'identifier': 'diff_drive', 'progress': 'cmake'}
+[0.019196] (diff_drive) Command: {'cmd': ['/usr/bin/cmake', '/home/aidan/ros_ws/src/diff_drive', '-DCMAKE_INSTALL_PREFIX=/home/aidan/ros_ws/install/diff_drive'], 'cwd': '/home/aidan/ros_ws/build/diff_drive', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aidan'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aidan'), ('OLDPWD', '/home/aidan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2402'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aidan/ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aidan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aidan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/peuter:@/tmp/.ICE-unix/2185,unix/peuter:/tmp/.ICE-unix/2185'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f08626a0_0250_4aa7_ac7a_2a5e5e1a7585'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FPTYI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aidan/ros_ws/build/diff_drive'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble')]), 'shell': False}
+[0.021950] (diff_robot) JobProgress: {'identifier': 'diff_robot', 'progress': 'cmake'}
+[0.022810] (diff_robot) Command: {'cmd': ['/usr/bin/cmake', '/home/aidan/ros_ws/src/diff_robot', '-DCMAKE_INSTALL_PREFIX=/home/aidan/ros_ws/install/diff_robot'], 'cwd': '/home/aidan/ros_ws/build/diff_robot', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aidan'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aidan'), ('OLDPWD', '/home/aidan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2402'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aidan/ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aidan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aidan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/peuter:@/tmp/.ICE-unix/2185,unix/peuter:/tmp/.ICE-unix/2185'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f08626a0_0250_4aa7_ac7a_2a5e5e1a7585'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FPTYI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aidan/ros_ws/build/diff_robot'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble')]), 'shell': False}
+[0.026032] (rr_arm) JobProgress: {'identifier': 'rr_arm', 'progress': 'cmake'}
+[0.026545] (rr_arm) Command: {'cmd': ['/usr/bin/cmake', '/home/aidan/ros_ws/src/rr_arm', '-DCMAKE_INSTALL_PREFIX=/home/aidan/ros_ws/install/rr_arm'], 'cwd': '/home/aidan/ros_ws/build/rr_arm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aidan'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aidan'), ('OLDPWD', '/home/aidan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2402'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aidan/ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aidan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aidan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/peuter:@/tmp/.ICE-unix/2185,unix/peuter:/tmp/.ICE-unix/2185'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f08626a0_0250_4aa7_ac7a_2a5e5e1a7585'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FPTYI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aidan/ros_ws/build/rr_arm'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble')]), 'shell': False}
+[0.091511] (diff_drive) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.096063] (diff_robot) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099410] (rr_arm) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099671] (-) TimerEvent: {}
+[0.167629] (diff_drive) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.171108] (diff_robot) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.176441] (rr_arm) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.176786] (diff_drive) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.180296] (diff_robot) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.185887] (rr_arm) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.199817] (-) TimerEvent: {}
+[0.262658] (diff_drive) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.263160] (diff_robot) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.270652] (rr_arm) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.274265] (diff_robot) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.274508] (diff_drive) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.274830] (diff_robot) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.275034] (diff_drive) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.275308] (diff_robot) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.275531] (diff_drive) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.279220] (diff_robot) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.279484] (diff_drive) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.282255] (rr_arm) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.282688] (rr_arm) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.283280] (rr_arm) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.287280] (rr_arm) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.299944] (-) TimerEvent: {}
+[0.378970] (diff_robot) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.379182] (diff_drive) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.388520] (rr_arm) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.398919] (rr_arm) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.399313] (rr_arm) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.399532] (diff_drive) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.399738] (diff_robot) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.400003] (-) TimerEvent: {}
+[0.400303] (diff_drive) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.400432] (rr_arm) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.400542] (diff_robot) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.401227] (diff_robot) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.401425] (diff_drive) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.403369] (rr_arm) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.406235] (diff_robot) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.406400] (diff_drive) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.500110] (-) TimerEvent: {}
+[0.600408] (-) TimerEvent: {}
+[0.610813] (rr_arm) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.614734] (diff_drive) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.620256] (diff_robot) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.700500] (-) TimerEvent: {}
+[0.741247] (diff_drive) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.743272] (rr_arm) StdoutLine: {'line': b'-- Found ros_gz_sim: 0.244.20 (/opt/ros/humble/share/ros_gz_sim/cmake)\n'}
+[0.744658] (diff_robot) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.794806] (diff_drive) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.800434] (rr_arm) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.800649] (-) TimerEvent: {}
+[0.802003] (diff_drive) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.802695] (diff_robot) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.807397] (rr_arm) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.809784] (diff_robot) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.814082] (diff_drive) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.819114] (rr_arm) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.822054] (diff_robot) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.832026] (diff_drive) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.837162] (rr_arm) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.841300] (diff_robot) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.856598] (diff_drive) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.861062] (rr_arm) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.865054] (diff_robot) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.900803] (-) TimerEvent: {}
+[0.917840] (diff_drive) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.921395] (diff_drive) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.921657] (rr_arm) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.925123] (rr_arm) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.927040] (diff_robot) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.931965] (diff_robot) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.000933] (-) TimerEvent: {}
+[1.033223] (diff_drive) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.039248] (rr_arm) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.042616] (diff_robot) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.080491] (diff_robot) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.089922] (diff_drive) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.095268] (rr_arm) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.101016] (-) TimerEvent: {}
+[1.136772] (diff_robot) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.147094] (diff_drive) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.148949] (diff_robot) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.152367] (rr_arm) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.158927] (diff_drive) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.163941] (rr_arm) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.201134] (-) TimerEvent: {}
+[1.237249] (diff_robot) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.237800] (diff_robot) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.249970] (diff_drive) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.250506] (diff_drive) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.253404] (rr_arm) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.253724] (rr_arm) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.301274] (-) TimerEvent: {}
+[1.329045] (diff_robot) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.330588] (diff_robot) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.340681] (diff_drive) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.342563] (diff_drive) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.343966] (rr_arm) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.345696] (rr_arm) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.401425] (-) TimerEvent: {}
+[1.404995] (diff_robot) StdoutLine: {'line': b'-- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)\n'}
+[1.415148] (diff_drive) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.425294] (rr_arm) StdoutLine: {'line': b'-- Found ros_gz_bridge: 0.244.20 (/opt/ros/humble/share/ros_gz_bridge/cmake)\n'}
+[1.446765] (diff_robot) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[1.448916] (diff_robot) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[1.449264] (diff_robot) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.501569] (-) TimerEvent: {}
+[1.511921] (rr_arm) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[1.521682] (diff_drive) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.522416] (diff_drive) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.523154] (diff_drive) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.524501] (diff_drive) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.526105] (diff_drive) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.532144] (diff_drive) StdoutLine: {'line': b'-- Generating done\n'}
+[1.535268] (diff_drive) StdoutLine: {'line': b'-- Build files have been written to: /home/aidan/ros_ws/build/diff_drive\n'}
+[1.547008] (diff_drive) CommandEnded: {'returncode': 0}
+[1.547839] (diff_drive) JobProgress: {'identifier': 'diff_drive', 'progress': 'build'}
+[1.549075] (diff_drive) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/aidan/ros_ws/build/diff_drive', '--', '-j8', '-l8'], 'cwd': '/home/aidan/ros_ws/build/diff_drive', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aidan'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aidan'), ('OLDPWD', '/home/aidan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2402'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aidan/ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aidan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aidan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/peuter:@/tmp/.ICE-unix/2185,unix/peuter:/tmp/.ICE-unix/2185'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f08626a0_0250_4aa7_ac7a_2a5e5e1a7585'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FPTYI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aidan/ros_ws/build/diff_drive'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble')]), 'shell': False}
+[1.599690] (diff_drive) CommandEnded: {'returncode': 0}
+[1.600700] (diff_drive) JobProgress: {'identifier': 'diff_drive', 'progress': 'install'}
+[1.601642] (-) TimerEvent: {}
+[1.603753] (rr_arm) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[1.611324] (diff_drive) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/aidan/ros_ws/build/diff_drive'], 'cwd': '/home/aidan/ros_ws/build/diff_drive', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aidan'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aidan'), ('OLDPWD', '/home/aidan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2402'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aidan/ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aidan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aidan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/peuter:@/tmp/.ICE-unix/2185,unix/peuter:/tmp/.ICE-unix/2185'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f08626a0_0250_4aa7_ac7a_2a5e5e1a7585'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FPTYI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aidan/ros_ws/build/diff_drive'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble')]), 'shell': False}
+[1.620200] (diff_drive) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.620555] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive//launch\n'}
+[1.620711] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive//launch/sim.launch.py\n'}
+[1.620912] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive//urdf\n'}
+[1.621137] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive//urdf/diff_bot.urdf.xacro\n'}
+[1.621285] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive//config\n'}
+[1.621393] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive//config/controllers.yaml\n'}
+[1.621546] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/ament_index/resource_index/package_run_dependencies/diff_drive\n'}
+[1.621692] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/ament_index/resource_index/parent_prefix_path/diff_drive\n'}
+[1.621831] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/environment/ament_prefix_path.sh\n'}
+[1.621952] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/environment/ament_prefix_path.dsv\n'}
+[1.622083] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/environment/path.sh\n'}
+[1.622209] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/environment/path.dsv\n'}
+[1.622344] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/local_setup.bash\n'}
+[1.622497] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/local_setup.sh\n'}
+[1.622745] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/local_setup.zsh\n'}
+[1.622890] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/local_setup.dsv\n'}
+[1.623024] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/package.dsv\n'}
+[1.623243] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/ament_index/resource_index/packages/diff_drive\n'}
+[1.623437] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/cmake/diff_driveConfig.cmake\n'}
+[1.623620] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/cmake/diff_driveConfig-version.cmake\n'}
+[1.623854] (diff_drive) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/package.xml\n'}
+[1.625928] (diff_drive) CommandEnded: {'returncode': 0}
+[1.651060] (diff_drive) JobEnded: {'identifier': 'diff_drive', 'rc': 0}
+[1.684113] (diff_robot) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[1.697243] (diff_robot) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") \n'}
+[1.698899] (diff_robot) StdoutLine: {'line': b"-- Checking for module 'bullet>=2.82'\n"}
+[1.701724] (-) TimerEvent: {}
+[1.714161] (diff_robot) StdoutLine: {'line': b'--   Found bullet, version 3.05\n'}
+[1.801845] (-) TimerEvent: {}
+[1.820173] (diff_robot) StdoutLine: {'line': b'-- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") \n'}
+[1.874647] (diff_robot) StdoutLine: {'line': b'-- Found assimp: /usr/include (found version "5.2.0") \n'}
+[1.898638] (diff_robot) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[1.901943] (-) TimerEvent: {}
+[1.932626] (diff_robot) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time \n'}
+[1.949486] (diff_robot) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[1.955343] (diff_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.962747] (diff_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[1.964559] (diff_robot) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[1.965234] (diff_robot) StdoutLine: {'line': b'-- OGRE_PREFIX_WATCH changed.\n'}
+[1.971333] (diff_robot) StdoutLine: {'line': b"-- Checking for module 'OGRE'\n"}
+[1.984641] (diff_robot) StdoutLine: {'line': b'--   Found OGRE, version 1.9.0\n'}
+[2.002093] (-) TimerEvent: {}
+[2.016614] (diff_robot) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[2.024177] (diff_robot) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[2.038285] (diff_robot) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[2.042298] (rr_arm) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.044906] (diff_robot) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[2.045191] (diff_robot) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[2.052535] (diff_robot) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[2.052781] (diff_robot) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[2.058978] (diff_robot) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[2.059158] (diff_robot) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[2.065456] (diff_robot) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[2.065660] (diff_robot) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[2.071744] (diff_robot) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[2.072099] (diff_robot) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[2.078327] (diff_robot) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[2.102180] (-) TimerEvent: {}
+[2.149158] (rr_arm) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[2.151062] (rr_arm) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.152386] (rr_arm) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[2.158685] (rr_arm) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.160248] (rr_arm) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.166746] (rr_arm) StdoutLine: {'line': b'-- Generating done\n'}
+[2.170386] (rr_arm) StdoutLine: {'line': b'-- Build files have been written to: /home/aidan/ros_ws/build/rr_arm\n'}
+[2.184721] (rr_arm) CommandEnded: {'returncode': 0}
+[2.185548] (rr_arm) JobProgress: {'identifier': 'rr_arm', 'progress': 'build'}
+[2.186090] (rr_arm) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/aidan/ros_ws/build/rr_arm', '--', '-j8', '-l8'], 'cwd': '/home/aidan/ros_ws/build/rr_arm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aidan'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aidan'), ('OLDPWD', '/home/aidan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2402'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aidan/ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aidan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aidan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/peuter:@/tmp/.ICE-unix/2185,unix/peuter:/tmp/.ICE-unix/2185'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f08626a0_0250_4aa7_ac7a_2a5e5e1a7585'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FPTYI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aidan/ros_ws/build/rr_arm'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble')]), 'shell': False}
+[2.202337] (-) TimerEvent: {}
+[2.220919] (diff_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.223543] (diff_robot) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[2.224179] (diff_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[2.234400] (rr_arm) CommandEnded: {'returncode': 0}
+[2.235388] (rr_arm) JobProgress: {'identifier': 'rr_arm', 'progress': 'install'}
+[2.235959] (rr_arm) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/aidan/ros_ws/build/rr_arm'], 'cwd': '/home/aidan/ros_ws/build/rr_arm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aidan'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aidan'), ('OLDPWD', '/home/aidan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2402'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aidan/ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aidan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aidan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/peuter:@/tmp/.ICE-unix/2185,unix/peuter:/tmp/.ICE-unix/2185'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f08626a0_0250_4aa7_ac7a_2a5e5e1a7585'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FPTYI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aidan/ros_ws/build/rr_arm'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble')]), 'shell': False}
+[2.244921] (rr_arm) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.245348] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/launch\n'}
+[2.245620] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/launch/view.launch.py\n'}
+[2.245869] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/launch/gazebo.launch.py\n'}
+[2.246035] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/urdf\n'}
+[2.246195] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/urdf/rr_arm_bot.urdf.xacro\n'}
+[2.246332] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/worlds\n'}
+[2.246472] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/worlds/base.sdf\n'}
+[2.246614] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/config\n'}
+[2.246842] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/config/view.rviz\n'}
+[2.247020] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/config/gazebo.yaml\n'}
+[2.247170] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/config/control.yaml\n'}
+[2.247326] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/ament_index/resource_index/package_run_dependencies/rr_arm\n'}
+[2.247527] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/ament_index/resource_index/parent_prefix_path/rr_arm\n'}
+[2.247721] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/environment/ament_prefix_path.sh\n'}
+[2.247905] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/environment/ament_prefix_path.dsv\n'}
+[2.248049] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/environment/path.sh\n'}
+[2.248191] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/environment/path.dsv\n'}
+[2.248291] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/local_setup.bash\n'}
+[2.248455] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/local_setup.sh\n'}
+[2.248556] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/local_setup.zsh\n'}
+[2.248655] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/local_setup.dsv\n'}
+[2.248755] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/package.dsv\n'}
+[2.248884] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/ament_index/resource_index/packages/rr_arm\n'}
+[2.249006] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/cmake/rr_armConfig.cmake\n'}
+[2.249169] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/cmake/rr_armConfig-version.cmake\n'}
+[2.249254] (rr_arm) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/package.xml\n'}
+[2.250215] (diff_robot) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[2.251560] (rr_arm) CommandEnded: {'returncode': 0}
+[2.265749] (diff_robot) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[2.266952] (rr_arm) JobEnded: {'identifier': 'rr_arm', 'rc': 0}
+[2.271851] (diff_robot) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[2.286000] (diff_robot) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[2.302466] (-) TimerEvent: {}
+[2.324537] (diff_robot) StdoutLine: {'line': b'-- Found ZeroMQ: TRUE (Required is at least version "4") \n'}
+[2.332101] (diff_robot) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[2.344980] (diff_robot) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[2.378984] (diff_robot) StdoutLine: {'line': b'-- Found UUID: TRUE  \n'}
+[2.381572] (diff_robot) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[2.382312] (diff_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[2.402600] (-) TimerEvent: {}
+[2.405421] (diff_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.411191] (diff_robot) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[2.423674] (diff_robot) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[2.456620] (diff_robot) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[2.459325] (diff_robot) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[2.460074] (diff_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[2.460387] (diff_robot) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[2.461428] (diff_robot) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[2.463575] (diff_robot) StdoutLine: {'line': b'-- Found DL: TRUE  \n'}
+[2.477577] (diff_robot) StdoutLine: {'line': b'-- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") \n'}
+[2.478315] (diff_robot) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[2.480785] (diff_robot) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[2.481454] (diff_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[2.481991] (diff_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.485248] (diff_robot) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[2.485927] (diff_robot) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[2.502738] (-) TimerEvent: {}
+[2.566989] (diff_robot) StdoutLine: {'line': b'-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  \n'}
+[2.575581] (diff_robot) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[2.587951] (diff_robot) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[2.602832] (-) TimerEvent: {}
+[2.619740] (diff_robot) StdoutLine: {'line': b'-- Found JSONCPP: TRUE  \n'}
+[2.625811] (diff_robot) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[2.639577] (diff_robot) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[2.673220] (diff_robot) StdoutLine: {'line': b'-- Found ZIP: TRUE  \n'}
+[2.673874] (diff_robot) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[2.674433] (diff_robot) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.675043] (diff_robot) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[2.678730] (diff_robot) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[2.679244] (diff_robot) StdoutLine: {'line': b"-- Checking for module 'tbb'\n"}
+[2.692452] (diff_robot) StdoutLine: {'line': b'--   Found tbb, version 2021.5.0\n'}
+[2.702951] (-) TimerEvent: {}
+[2.725677] (diff_robot) StdoutLine: {'line': b'-- Found controller_manager: 2.51.0 (/opt/ros/humble/share/controller_manager/cmake)\n'}
+[2.803117] (-) TimerEvent: {}
+[2.852125] (diff_robot) StdoutLine: {'line': b'-- Found diff_drive_controller: 2.52.0 (/opt/ros/humble/share/diff_drive_controller/cmake)\n'}
+[2.903252] (-) TimerEvent: {}
+[2.906561] (diff_robot) StdoutLine: {'line': b'-- Found nav2_msgs: 1.1.20 (/opt/ros/humble/share/nav2_msgs/cmake)\n'}
+[2.940148] (diff_robot) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[3.003381] (-) TimerEvent: {}
+[3.040972] (diff_robot) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[3.041257] (diff_robot) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[3.041349] (diff_robot) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[3.042551] (diff_robot) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[3.044672] (diff_robot) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[3.045914] (diff_robot) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[3.051082] (diff_robot) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[3.051224] (diff_robot) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[3.052376] (diff_robot) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[3.053816] (diff_robot) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.070707] (diff_robot) StdoutLine: {'line': b'-- Generating done\n'}
+[3.078592] (diff_robot) StdoutLine: {'line': b'-- Build files have been written to: /home/aidan/ros_ws/build/diff_robot\n'}
+[3.095936] (diff_robot) CommandEnded: {'returncode': 0}
+[3.098430] (diff_robot) JobProgress: {'identifier': 'diff_robot', 'progress': 'build'}
+[3.098542] (diff_robot) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/aidan/ros_ws/build/diff_robot', '--', '-j8', '-l8'], 'cwd': '/home/aidan/ros_ws/build/diff_robot', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aidan'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aidan'), ('OLDPWD', '/home/aidan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2402'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aidan/ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aidan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aidan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/peuter:@/tmp/.ICE-unix/2185,unix/peuter:/tmp/.ICE-unix/2185'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f08626a0_0250_4aa7_ac7a_2a5e5e1a7585'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FPTYI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aidan/ros_ws/build/diff_robot'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble')]), 'shell': False}
+[3.103459] (-) TimerEvent: {}
+[3.160849] (diff_robot) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/vel_publisher.dir/src/vel_publisher.cpp.o\x1b[0m\n'}
+[3.161070] (diff_robot) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/pose_publisher.dir/src/odom_pose.cpp.o\x1b[0m\n'}
+[3.203590] (-) TimerEvent: {}
+[3.303981] (-) TimerEvent: {}
+[3.404298] (-) TimerEvent: {}
+[3.504618] (-) TimerEvent: {}
+[3.605006] (-) TimerEvent: {}
+[3.705366] (-) TimerEvent: {}
+[3.805772] (-) TimerEvent: {}
+[3.906147] (-) TimerEvent: {}
+[4.006483] (-) TimerEvent: {}
+[4.106815] (-) TimerEvent: {}
+[4.207167] (-) TimerEvent: {}
+[4.307601] (-) TimerEvent: {}
+[4.408004] (-) TimerEvent: {}
+[4.508344] (-) TimerEvent: {}
+[4.608672] (-) TimerEvent: {}
+[4.709047] (-) TimerEvent: {}
+[4.809400] (-) TimerEvent: {}
+[4.909756] (-) TimerEvent: {}
+[5.010144] (-) TimerEvent: {}
+[5.110491] (-) TimerEvent: {}
+[5.210888] (-) TimerEvent: {}
+[5.311285] (-) TimerEvent: {}
+[5.411689] (-) TimerEvent: {}
+[5.512045] (-) TimerEvent: {}
+[5.612380] (-) TimerEvent: {}
+[5.712723] (-) TimerEvent: {}
+[5.813036] (-) TimerEvent: {}
+[5.913378] (-) TimerEvent: {}
+[6.013732] (-) TimerEvent: {}
+[6.114055] (-) TimerEvent: {}
+[6.214463] (-) TimerEvent: {}
+[6.314845] (-) TimerEvent: {}
+[6.415220] (-) TimerEvent: {}
+[6.515587] (-) TimerEvent: {}
+[6.616017] (-) TimerEvent: {}
+[6.716424] (-) TimerEvent: {}
+[6.816826] (-) TimerEvent: {}
+[6.917195] (-) TimerEvent: {}
+[7.017579] (-) TimerEvent: {}
+[7.117996] (-) TimerEvent: {}
+[7.218344] (-) TimerEvent: {}
+[7.318714] (-) TimerEvent: {}
+[7.419057] (-) TimerEvent: {}
+[7.519402] (-) TimerEvent: {}
+[7.619734] (-) TimerEvent: {}
+[7.720083] (-) TimerEvent: {}
+[7.820467] (-) TimerEvent: {}
+[7.920834] (-) TimerEvent: {}
+[8.021186] (-) TimerEvent: {}
+[8.121554] (-) TimerEvent: {}
+[8.221883] (-) TimerEvent: {}
+[8.322191] (-) TimerEvent: {}
+[8.422566] (-) TimerEvent: {}
+[8.522907] (-) TimerEvent: {}
+[8.623294] (-) TimerEvent: {}
+[8.723642] (-) TimerEvent: {}
+[8.743291] (diff_robot) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable vel_publisher\x1b[0m\n'}
+[8.823780] (-) TimerEvent: {}
+[8.924160] (-) TimerEvent: {}
+[8.976777] (diff_robot) StdoutLine: {'line': b'[ 75%] Built target vel_publisher\n'}
+[9.024305] (-) TimerEvent: {}
+[9.124683] (-) TimerEvent: {}
+[9.225071] (-) TimerEvent: {}
+[9.325444] (-) TimerEvent: {}
+[9.425724] (-) TimerEvent: {}
+[9.526067] (-) TimerEvent: {}
+[9.626375] (-) TimerEvent: {}
+[9.726741] (-) TimerEvent: {}
+[9.827105] (-) TimerEvent: {}
+[9.927420] (-) TimerEvent: {}
+[10.027798] (-) TimerEvent: {}
+[10.128160] (-) TimerEvent: {}
+[10.228462] (-) TimerEvent: {}
+[10.328791] (-) TimerEvent: {}
+[10.429144] (-) TimerEvent: {}
+[10.529507] (-) TimerEvent: {}
+[10.629897] (-) TimerEvent: {}
+[10.730201] (-) TimerEvent: {}
+[10.830563] (-) TimerEvent: {}
+[10.930894] (-) TimerEvent: {}
+[11.031249] (-) TimerEvent: {}
+[11.131596] (-) TimerEvent: {}
+[11.232021] (-) TimerEvent: {}
+[11.332352] (-) TimerEvent: {}
+[11.432722] (-) TimerEvent: {}
+[11.533047] (-) TimerEvent: {}
+[11.633381] (-) TimerEvent: {}
+[11.733729] (-) TimerEvent: {}
+[11.834089] (-) TimerEvent: {}
+[11.934430] (-) TimerEvent: {}
+[12.034764] (-) TimerEvent: {}
+[12.135101] (-) TimerEvent: {}
+[12.235433] (-) TimerEvent: {}
+[12.335737] (-) TimerEvent: {}
+[12.436070] (-) TimerEvent: {}
+[12.536400] (-) TimerEvent: {}
+[12.636737] (-) TimerEvent: {}
+[12.737068] (-) TimerEvent: {}
+[12.837448] (-) TimerEvent: {}
+[12.937761] (-) TimerEvent: {}
+[13.038125] (-) TimerEvent: {}
+[13.138460] (-) TimerEvent: {}
+[13.238718] (-) TimerEvent: {}
+[13.306993] (diff_robot) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable pose_publisher\x1b[0m\n'}
+[13.338839] (-) TimerEvent: {}
+[13.439262] (-) TimerEvent: {}
+[13.539675] (-) TimerEvent: {}
+[13.640032] (-) TimerEvent: {}
+[13.740406] (-) TimerEvent: {}
+[13.772352] (diff_robot) StdoutLine: {'line': b'[100%] Built target pose_publisher\n'}
+[13.784787] (diff_robot) CommandEnded: {'returncode': 0}
+[13.786791] (diff_robot) JobProgress: {'identifier': 'diff_robot', 'progress': 'install'}
+[13.786960] (diff_robot) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/aidan/ros_ws/build/diff_robot'], 'cwd': '/home/aidan/ros_ws/build/diff_robot', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aidan'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aidan'), ('OLDPWD', '/home/aidan'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2402'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aidan/ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aidan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aidan'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/peuter:@/tmp/.ICE-unix/2185,unix/peuter:/tmp/.ICE-unix/2185'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f08626a0_0250_4aa7_ac7a_2a5e5e1a7585'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FPTYI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aidan/ros_ws/build/diff_robot'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aidan/ros_ws/install/rr_arm:/home/aidan/ros_ws/install/diff_robot:/home/aidan/ros_ws/install/diff_drive:/opt/ros/humble')]), 'shell': False}
+[13.796140] (diff_robot) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[13.796388] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//launch\n'}
+[13.796517] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//launch/robot.launch.py\n'}
+[13.796672] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//launch/new.launch.py\n'}
+[13.796901] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control\n'}
+[13.797038] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/pure_pursit.py\n'}
+[13.797133] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/diff_drive_controller.yaml\n'}
+[13.797226] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/keyboard_control.py\n'}
+[13.797318] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/visualize.py\n'}
+[13.797438] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/lib/diff_robot/pose_publisher\n'}
+[13.800282] (diff_robot) StdoutLine: {'line': b'-- Set runtime path of "/home/aidan/ros_ws/install/diff_robot/lib/diff_robot/pose_publisher" to ""\n'}
+[13.800433] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/lib/diff_robot/vel_publisher\n'}
+[13.801398] (diff_robot) StdoutLine: {'line': b'-- Set runtime path of "/home/aidan/ros_ws/install/diff_robot/lib/diff_robot/vel_publisher" to ""\n'}
+[13.801650] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/ament_index/resource_index/package_run_dependencies/diff_robot\n'}
+[13.801822] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/ament_index/resource_index/parent_prefix_path/diff_robot\n'}
+[13.802061] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/ament_prefix_path.sh\n'}
+[13.802248] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/ament_prefix_path.dsv\n'}
+[13.802405] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/path.sh\n'}
+[13.802569] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/path.dsv\n'}
+[13.802765] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.bash\n'}
+[13.802927] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.sh\n'}
+[13.803099] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.zsh\n'}
+[13.803261] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.dsv\n'}
+[13.803433] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/package.dsv\n'}
+[13.803649] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/ament_index/resource_index/packages/diff_robot\n'}
+[13.803837] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/cmake/diff_robotConfig.cmake\n'}
+[13.803980] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/cmake/diff_robotConfig-version.cmake\n'}
+[13.804133] (diff_robot) StdoutLine: {'line': b'-- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/package.xml\n'}
+[13.806214] (diff_robot) CommandEnded: {'returncode': 0}
+[13.820613] (diff_robot) JobEnded: {'identifier': 'diff_robot', 'rc': 0}
+[13.821832] (-) EventReactorShutdown: {}

@@ -1,0 +1,148 @@
+[0.023s] Invoking command in '/home/aidan/ros_ws/build/diff_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/diff_robot -- -j8 -l8
+[0.059s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.234s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.271s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.275s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.283s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.297s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.315s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.362s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.364s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.507s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.581s] -- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)
+[0.605s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.607s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.782s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[0.825s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[0.861s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[0.862s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.868s] -- Searching for dependencies of ignition-math6
+[0.869s] -- Looking for OGRE...
+[0.877s] -- Found Ogre Ghadamon (1.9.0)
+[0.877s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[0.890s] -- Looking for OGRE_Paging...
+[0.890s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[0.890s] -- Looking for OGRE_Terrain...
+[0.890s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[0.890s] -- Looking for OGRE_Property...
+[0.891s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[0.891s] -- Looking for OGRE_RTShaderSystem...
+[0.891s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[0.891s] -- Looking for OGRE_Volume...
+[0.891s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[0.891s] -- Looking for OGRE_Overlay...
+[0.891s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[1.037s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.037s] -- Looking for ignition-transport8 -- found version 8.2.1
+[1.038s] -- Searching for dependencies of ignition-transport8
+[1.061s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[1.075s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[1.082s] -- Checking for module 'libzmq >= 4'
+[1.098s] --   Found libzmq , version 4.3.4
+[1.143s] -- Checking for module 'uuid'
+[1.157s] --   Found uuid, version 2.37.2
+[1.190s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.191s] -- Searching for dependencies of ignition-msgs5
+[1.218s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.227s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.228s] -- Looking for ignition-common3 -- found version 3.14.0
+[1.229s] -- Searching for dependencies of ignition-common3
+[1.229s] -- Looking for dlfcn.h - found
+[1.229s] -- Looking for libdl - found
+[1.243s] -- Searching for <ignition-common3> component [graphics]
+[1.243s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[1.244s] -- Searching for dependencies of ignition-common3-graphics
+[1.245s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.246s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[1.247s] -- Searching for dependencies of ignition-fuel_tools4
+[1.293s] -- Checking for module 'jsoncpp'
+[1.307s] --   Found jsoncpp, version 1.9.5
+[1.349s] -- Checking for module 'libzip'
+[1.363s] --   Found libzip, version 1.7.3
+[1.398s] -- Looking for ignition-common3 -- found version 3.14.0
+[1.398s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.399s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.401s] -- Gazebo version: 11.10
+[1.403s] -- Found controller_manager: 2.51.0 (/opt/ros/humble/share/controller_manager/cmake)
+[1.547s] -- Found diff_drive_controller: 2.52.0 (/opt/ros/humble/share/diff_drive_controller/cmake)
+[1.604s] -- Found nav2_msgs: 1.1.20 (/opt/ros/humble/share/nav2_msgs/cmake)
+[1.640s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.741s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.742s] -- Configured cppcheck include dirs: 
+[1.742s] -- Configured cppcheck exclude dirs and/or files: 
+[1.743s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.744s] -- Added test 'lint_cmake' to check CMake code style
+[1.746s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.751s] -- Added test 'uncrustify' to check C / C++ code style
+[1.751s] -- Configured uncrustify additional arguments: 
+[1.752s] -- Added test 'xmllint' to check XML markup files
+[1.753s] -- Configuring done
+[1.771s] -- Generating done
+[1.780s] -- Build files have been written to: /home/aidan/ros_ws/build/diff_robot
+[1.819s] [35m[1mConsolidate compiler generated dependencies of target vel_publisher[0m
+[1.819s] [35m[1mConsolidate compiler generated dependencies of target pose_publisher[0m
+[1.838s] [100%] Built target vel_publisher
+[1.838s] [100%] Built target pose_publisher
+[1.851s] Invoked command in '/home/aidan/ros_ws/build/diff_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/diff_robot -- -j8 -l8
+[1.853s] Invoking command in '/home/aidan/ros_ws/build/diff_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aidan/ros_ws/build/diff_robot
+[1.862s] -- Install configuration: ""
+[1.862s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//launch
+[1.862s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//launch/robot.launch.py
+[1.862s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//launch/new.launch.py
+[1.862s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control
+[1.863s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/pure_pursit.py
+[1.863s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/diff_drive_controller.yaml
+[1.863s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/keyboard_control.py
+[1.863s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//control/visualize.py
+[1.863s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world
+[1.863s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/monza_track.world
+[1.863s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models
+[1.863s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane
+[1.863s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/model.sdf
+[1.863s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/model.config
+[1.863s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/model-1_4.sdf
+[1.864s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/materials
+[1.864s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/materials/textures
+[1.864s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/materials/textures/tarmac.png
+[1.866s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/materials/scripts
+[1.866s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/asphalt_plane/materials/scripts/asphalt.material
+[1.866s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/interlagos_track
+[1.866s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/interlagos_track/model.sdf
+[1.866s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/interlagos_track/model.config
+[1.866s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/interlagos_track/interlagos_track.stl
+[1.866s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/silverstone_track
+[1.866s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/silverstone_track/model.sdf
+[1.867s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/silverstone_track/model.config
+[1.867s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/silverstone_track/silverstone_track.stl
+[1.867s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/monza_track
+[1.867s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/monza_track/model.sdf
+[1.867s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/monza_track/model.config
+[1.867s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/models/monza_track/monza_track.stl
+[1.867s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/silverstone_track.world
+[1.867s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/office_small.world
+[1.868s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//world/interlagos_track.world
+[1.868s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map
+[1.868s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map/my_map.pgm
+[1.871s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map/slam_params.yaml
+[1.871s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map/map_io.cpp
+[1.872s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map/map_mode.cpp
+[1.872s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map/read_map.py
+[1.872s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot//map/my_map.yaml
+[1.872s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/lib/diff_robot/pose_publisher
+[1.872s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/lib/diff_robot/vel_publisher
+[1.873s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/ament_index/resource_index/package_run_dependencies/diff_robot
+[1.873s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/ament_index/resource_index/parent_prefix_path/diff_robot
+[1.873s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/ament_prefix_path.sh
+[1.873s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/ament_prefix_path.dsv
+[1.873s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/path.sh
+[1.873s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/environment/path.dsv
+[1.874s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.bash
+[1.874s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.sh
+[1.874s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.zsh
+[1.874s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/local_setup.dsv
+[1.874s] -- Installing: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/package.dsv
+[1.874s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/ament_index/resource_index/packages/diff_robot
+[1.874s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/cmake/diff_robotConfig.cmake
+[1.874s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/cmake/diff_robotConfig-version.cmake
+[1.874s] -- Up-to-date: /home/aidan/ros_ws/install/diff_robot/share/diff_robot/package.xml
+[1.877s] Invoked command in '/home/aidan/ros_ws/build/diff_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aidan/ros_ws/build/diff_robot

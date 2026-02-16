@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot xmlns:xacro="http://ros.org/wiki/xacro" name="rr_arm_bot">
+
+
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="1 1 0.25"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.5 0.5 0.5 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="1 1 0.25"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1.0"/>
+      <!-- Simple diagonal inertia assuming box -->
+      <inertia ixx="0.1" ixy="0.0" ixz="0.0"
+               iyy="0.1" iyz="0.0"
+               izz="0.1"/>
+    </inertial>
+  </link>
+
+  <joint name="arm1_joint" type="revolute">
+    <parent link="base_link"/>
+    <child link="arm1_link"/>
+    <origin xyz="0 0 0.25" rpy="0 ${pi/2} 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit lower="-${pi/2}" upper="${pi/2}" velocity="100" effort="100"/>
+    <gazebo>
+      <plugin name="gazebo_ros2_control" filename="libgazebo_ros2_control.so">
+         <parameters>$(find rr_arm)/config/control.yaml</parameters>
+      </plugin>
+    </gazebo>
+  </joint>
+
+  <link name="arm1_link">
+    <visual>
+      <origin xyz="-0.35 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="1 0.25 0.25"/>
+      </geometry>
+      <material name="red">
+            <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.35 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="1 0.25 0.25"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.5"/>
+      <inertia ixx="0.05" ixy="0.0" ixz="0.0"
+               iyy="0.05" iyz="0.0"
+               izz="0.05"/>
+    </inertial>
+  </link>
+
+  <joint name="arm2_joint" type="revolute">
+    <parent link="arm1_link"/>
+    <child link="arm2_link"/>
+    <origin xyz="-0.75 0 0.25" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <limit lower="-${pi}" upper="${pi}" velocity="100" effort="100"/>
+     <gazebo>
+      <plugin name="gazebo_ros2_control" filename="libgazebo_ros2_control.so">
+         <parameters>$(find rr_arm)/config/control.yaml</parameters>
+      </plugin>
+    </gazebo>
+  </joint> 
+
+  <link name="arm2_link">
+    <visual>
+      <origin xyz="-0.35 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="1 0.25 0.25"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.35 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="1 0.25 0.25"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.5"/>
+      <inertia ixx="0.05" ixy="0.0" ixz="0.0"
+               iyy="0.05" iyz="0.0"
+               izz="0.05"/>
+    </inertial>
+  </link>
+
+
+</robot>

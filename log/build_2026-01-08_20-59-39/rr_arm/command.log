@@ -1,0 +1,4 @@
+Invoking command in '/home/aidan/ros_ws/build/rr_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/rr_arm -- -j8 -l8
+Invoked command in '/home/aidan/ros_ws/build/rr_arm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/rr_arm -- -j8 -l8
+Invoking command in '/home/aidan/ros_ws/build/rr_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aidan/ros_ws/build/rr_arm
+Invoked command in '/home/aidan/ros_ws/build/rr_arm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aidan/ros_ws/build/rr_arm

@@ -1,0 +1,27 @@
+-- Install configuration: ""
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/launch
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/launch/view.launch.py
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/launch/gazebo.launch.py
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/urdf
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/urdf/rr_arm_bot.urdf.xacro
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/worlds
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/worlds/base.sdf
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/config
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/config/view.rviz
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/config/gazebo.yaml
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/config/control.yaml
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/ament_index/resource_index/package_run_dependencies/rr_arm
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/ament_index/resource_index/parent_prefix_path/rr_arm
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/environment/ament_prefix_path.sh
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/environment/path.sh
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/environment/path.dsv
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/local_setup.bash
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/local_setup.sh
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/local_setup.zsh
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/local_setup.dsv
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/package.dsv
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/ament_index/resource_index/packages/rr_arm
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/cmake/rr_armConfig.cmake
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/cmake/rr_armConfig-version.cmake
+-- Up-to-date: /home/aidan/ros_ws/install/rr_arm/share/rr_arm/package.xml

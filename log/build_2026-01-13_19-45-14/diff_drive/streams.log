@@ -1,0 +1,27 @@
+[0.013s] Invoking command in '/home/aidan/ros_ws/build/diff_drive': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/diff_drive -- -j8 -l8
+[0.051s] Invoked command in '/home/aidan/ros_ws/build/diff_drive' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aidan/ros_ws/build/diff_drive -- -j8 -l8
+[0.058s] Invoking command in '/home/aidan/ros_ws/build/diff_drive': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aidan/ros_ws/build/diff_drive
+[0.063s] -- Install configuration: ""
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive//launch
+[0.064s] -- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive//launch/sim.launch.py
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive//urdf
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive//urdf/diff_bot.urdf.xacro
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive//config
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive//config/controllers.yaml
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive//config/view.rviz
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/ament_index/resource_index/package_run_dependencies/diff_drive
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/ament_index/resource_index/parent_prefix_path/diff_drive
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/environment/ament_prefix_path.sh
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/environment/ament_prefix_path.dsv
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/environment/path.sh
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/environment/path.dsv
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/local_setup.bash
+[0.064s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/local_setup.sh
+[0.065s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/local_setup.zsh
+[0.065s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/local_setup.dsv
+[0.065s] -- Installing: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/package.dsv
+[0.065s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/ament_index/resource_index/packages/diff_drive
+[0.065s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/cmake/diff_driveConfig.cmake
+[0.065s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/cmake/diff_driveConfig-version.cmake
+[0.065s] -- Up-to-date: /home/aidan/ros_ws/install/diff_drive/share/diff_drive/package.xml
+[0.066s] Invoked command in '/home/aidan/ros_ws/build/diff_drive' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aidan/ros_ws/build/diff_drive
